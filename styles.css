@@ -685,9 +685,11 @@ p {
   width: min(1280px, calc(100% - 96px));
   min-height: 93px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 25px;
+  gap: 14px 25px;
   margin: 0 auto;
+  padding: 24px 0;
 }
 
 .footer-brand {
@@ -712,6 +714,20 @@ p {
   color: #62685e;
   font-size: 10px;
   font-weight: 600;
+}
+
+.listing {
+  flex-basis: 100%;
+  order: 3;
+  margin: 0;
+}
+
+.listing a {
+  display: inline-block;
+}
+
+.listing img {
+  display: block;
 }
 
 .copyright {
