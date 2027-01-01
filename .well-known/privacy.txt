@@ -1,7 +1,7 @@
 # Privacy
-Effective: 2026-11-17
+Effective: 2026-12-31
 Site: https://tomoz.thechels.uk/
-Policy: https://thechels.uk/app/privacy
+Policy: https://privacy.thechels.uk/
 
 This site has no accounts or advertising, and it sets no cookies.
 It uses Ahrefs Analytics to count page views. This is aggregate and does not use cookies.

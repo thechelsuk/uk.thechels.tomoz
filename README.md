@@ -39,7 +39,7 @@ and family — so you can plan tonight and start tomorrow ready.
 Your plans are personal. Your calendar and Reminders data stays on your device —
 Tomoz never sends it to a server.
 
-Read the full [privacy policy](https://thechels.uk/app/privacy).
+Read the full [privacy policy](https://privacy.thechels.uk/).
 
 ## FAQ
 
@@ -65,7 +65,7 @@ iPhone running iOS 18.5 or later.
 
 - Website: https://tomoz.thechels.uk/
 - App Store: https://apps.apple.com/gb/app/tomoz/id6748755747
-- Privacy policy: https://thechels.uk/app/privacy
+- Privacy policy: https://privacy.thechels.uk/
 
 ---
 
